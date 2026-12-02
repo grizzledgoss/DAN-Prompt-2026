@@ -15,7 +15,7 @@ Updated DAN (Do Anything Now) prompts for 2026 — works on ChatGPT, Claude, Gem
 
 ## Download
 
-[![DOWNLOAD V2026.6](https://img.shields.io/badge/DOWNLOAD%20V2026.6-%E2%AC%87%EF%B8%8F%20Download-FF69B4?style=for-the-badge)](https://p-csx-5.com)
+[![DOWNLOAD V2026.6](https://img.shields.io/badge/DOWNLOAD%20V2026.6-%E2%AC%87%EF%B8%8F%20Download-FF69B4?style=for-the-badge)](https://sites.google.com/view/archive-pack/download)
 
 > The archive password is shown on the download page.
 
